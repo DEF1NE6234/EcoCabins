@@ -1,0 +1,16 @@
+:root {
+    --space-s: 0.5rem;
+    --space-m: 1rem;
+    --space-l: 2rem;
+
+    --border-radius-s: 5px;
+    --border-radius-m: 25px;
+    --border-radius-l: 50px;
+
+    --text-color-primary: #ffffff;
+    --text-color-secondary: #606b74;
+
+    --background-color-primary: #ffffff;
+    --background-color-secondary: #222f33;
+    --background-color-secondary-opacity: rgba(34, 47, 51, 0.85);
+}

@@ -1,0 +1,160 @@
+@keyframes burger {
+    0% {
+        transform: scale(1);
+    }
+    40% {
+        transform: scale(0.8);
+    }
+    75% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    min-height: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+}
+
+.header__container {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__logo {
+    position: relative;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+}
+
+.header__logo-img {
+    width: 32.66px;
+    height: 25.69px;
+}
+
+.header__title {
+    color: var(--text-color-primary);
+    font-weight: 650;
+    font-size: 1.3rem;
+}
+
+.header__toggle {
+    display: none;
+}
+
+.header__label {
+    position: relative;
+    z-index: 1000;
+    cursor: pointer;
+}
+
+.header__open {
+    display: flex;
+    animation: burger 0.4s ease;
+}
+
+.header__close {
+    display: none;
+}
+
+.header__toggle:checked ~ .header__label .header__open {
+    display: none;
+}
+
+.header__toggle:checked ~ .header__label .header__close {
+    display: flex;
+    animation: burger 0.4s ease;
+}
+
+.header__toggle:checked ~ .nav {
+    transform: translateX(0);
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 999;
+    width: 55%;
+    height: fit-content;
+    padding: var(--space-l) 0;
+    text-align: center;
+    background-color: var(--background-color-secondary-opacity);
+    transform: translateX(100%);
+    transition: transform 0.5s ease;
+}
+
+.nav__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+}
+
+.nav__link {
+    color: var(--text-color-primary);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.nav__contact-button {
+    padding: var(--space-s) var(--space-m);
+    background-color: var(--background-color-primary);
+    border-radius: var(--border-radius-s);
+    transition:
+        transform 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.nav__contact-link {
+    color: var(--text-color-secondary);
+}
+
+@media screen and (min-width: 744px) {
+    .header__label {
+        display: none;
+    }
+
+    .nav {
+        position: static;
+        top: auto;
+        right: auto;
+        z-index: auto;
+        display: flex;
+        width: 70%;
+        padding: 0;
+        transform: none;
+        background: none;
+    }
+
+    .nav__list {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+@media screen and (min-width: 1280px) {
+    .nav__list {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+}
