@@ -16,4 +16,7 @@
     --background-color-secondary-opacity: rgba(34, 47, 51, 0.85);
     --background-color-thirdy: #222f33;
     --background-header: rgba(0, 0, 0, 0.2);
+
+    --background-hover-primary: rgba(255, 255, 255, 0.2);
+    --background-active-primary: rgba(255, 255, 255, 0.4);
 }

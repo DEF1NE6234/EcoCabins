@@ -112,11 +112,28 @@
     font-weight: 700;
     font-size: 1rem;
 }
-
+.nav__item {
+    border-radius: var(--border-radius-s);
+    transition: padding 0.25s ease;
+}
+.nav__item:hover {
+    padding: var(--space-s);
+    background-color: var(--background-hover-primary);
+}
+.nav__item:active {
+    background-color: var(--background-active-primary);
+}
 .nav__contact-button {
     padding: var(--space-s) var(--space-m);
     background-color: var(--background-color-primary);
     border-radius: var(--border-radius-s);
+}
+.nav__contact-button:hover {
+    padding: var(--space-s) var(--space-l);
+    background-color: var(--background-color-primary);
+}
+.nav__contact-button:active {
+    background-color: var(--background-active-primary);
 }
 
 .nav__contact-link {

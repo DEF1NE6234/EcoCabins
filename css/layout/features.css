@@ -5,6 +5,7 @@
     background: var(--background-color-primary);
     padding: var(--space-l) 0;
 }
+
 .features__container {
     display: flex;
     flex-direction: column;
@@ -13,6 +14,7 @@
     text-align: left;
     gap: var(--space-m);
 }
+
 .features__box {
     display: flex;
     flex-direction: column;
@@ -21,18 +23,21 @@
     text-align: left;
     gap: var(--space-m);
 }
+
 .features__title {
     font-family: "Merriweather", sans-serif;
     color: var(--text-color-thirdy);
     font-weight: 900;
     font-size: clamp(1.5rem, 6.2vw, 1.875rem);
 }
+
 .features__label {
     font-family: "Rubik", sans-serif;
     color: var(--text-color-secondary);
     font-weight: 400;
     font-size: 0.875rem;
 }
+
 .features__button {
     font-family: "Rubik", sans-serif;
     color: var(--text-color-thirdy);
@@ -41,7 +46,25 @@
     padding: var(--space-s) var(--space-l);
     border-radius: var(--border-radius-s);
     border: solid 2px var(--text-color-secondary);
+    background-color: transparent;
+    text-decoration: none;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
 }
+
+.features__button:hover {
+    background-color: var(--background-color-secondary);
+    color: var(--text-color-primary);
+    border-color: var(--background-color-secondary);
+}
+
+.features__button:active {
+    background-color: var(--text-color-thirdy);
+    border-color: var(--text-color-thirdy);
+}
+
 .features__img {
     display: none;
 }
@@ -50,10 +73,12 @@
     .features__container {
         flex-direction: row;
     }
+
     .features__img {
         display: block;
         width: 32.2vw;
     }
+
     .features__box {
         width: calc(100% - 33vw - var(--space-l));
     }
