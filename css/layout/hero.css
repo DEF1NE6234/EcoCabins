@@ -1,0 +1,49 @@
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: url("../../img/hero.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    aspect-ratio: 2 / 1.5;
+}
+.hero__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero__title {
+    font-family: "Rubik", sans-serif;
+    color: var(--text-color-primary);
+    font-weight: 500;
+    font-size: clamp(0.875rem, 3.6vw, 1rem);
+}
+
+.hero__label {
+    color: var(--text-color-primary);
+    font-weight: 900;
+    font-size: clamp(1rem, 4.1vw, 1.875rem);
+    width: 60%;
+    font-family: "Merriweather", sans-serif;
+}
+.hero__link {
+    font-family: "Rubik", sans-serif;
+    color: var(--text-color-primary);
+    font-weight: 500;
+    font-size: 0.75rem;
+    transform: rotate(90deg);
+    display: flex;
+    width: 100vw;
+    align-items: center;
+    justify-content: center;
+}
+.hero__link-svg {
+    width: 32px;
+    height: 32px;
+}
+@media screen and (min-width: 744px) {
+    .hero__link {
+        transform: none;
+    }
+}

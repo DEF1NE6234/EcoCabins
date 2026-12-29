@@ -1,0 +1,44 @@
+.innovation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--background-color-thirdy);
+    padding: var(--space-l) 0;
+}
+.innovation__container {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    text-align: left;
+    gap: var(--space-m);
+}
+.innovation__title {
+    font-family: "Merriweather", sans-serif;
+    color: var(--text-color-primary);
+    font-weight: 900;
+    font-size: 1.875rem;
+}
+.innovation__box {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: var(--space-m);
+}
+.innovation__label {
+    font-family: "Rubik", sans-serif;
+    color: var(--text-color-secondary);
+    font-weight: 400;
+    font-size: 0.875rem;
+}
+@media screen and (min-width: 744px) {
+    .innovation__box {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .innovation__label {
+        width: calc((100% - var(--space-m)) / 2);
+    }
+}

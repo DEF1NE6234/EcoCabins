@@ -14,7 +14,7 @@
 }
 
 .header {
-    position: sticky;
+    position: fixed;
     top: 0;
     z-index: 1000;
     width: 100%;
@@ -22,7 +22,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: none;
+    background: var(--background-header);
 }
 
 .header__container {
@@ -117,9 +117,6 @@
     padding: var(--space-s) var(--space-m);
     background-color: var(--background-color-primary);
     border-radius: var(--border-radius-s);
-    transition:
-        transform 0.2s ease,
-        opacity 0.2s ease;
 }
 
 .nav__contact-link {
@@ -133,9 +130,6 @@
 
     .nav {
         position: static;
-        top: auto;
-        right: auto;
-        z-index: auto;
         display: flex;
         width: 70%;
         padding: 0;

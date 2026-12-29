@@ -4,19 +4,29 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="css/main.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Geist+Pixel&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans+Saurashtra&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Geist+Pixel&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans+Saurashtra&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+            rel="stylesheet"
+        />
         <title>Document</title>
     </head>
     <body>
         <header class="header">
             <div class="container header__container">
-                <div class="header__logo">
+                <a href="index.html" class="header__logo">
                     <img
                         class="header__logo-img"
                         src="img/svg/Logo.svg"
                         alt="===svg==="
                     />
                     <p class="header__title">EcoCabins</p>
-                </div>
+                </a>
                 <input type="checkbox" id="burger" class="header__toggle" />
                 <label for="burger" class="header__label">
                     <img
@@ -53,5 +63,75 @@
                 </nav>
             </div>
         </header>
+        <main>
+            <section class="hero">
+                <div class="container hero__container">
+                    <div class="hero__text-block">
+                        <h1 class="hero__title">Duurzame tiny huisjes</h1>
+                        <p class="hero__label">
+                            Een ecologisch tiny huisje is zoveel mogelijk
+                            opgebouwd uit duurzame natuurlijke materialen
+                        </p>
+                    </div>
+                    <a
+                        class="hero__link"
+                        href="https://www.youtube.com/watch?v=fonnxsXJwSU"
+                    >
+                        <img
+                            class="hero__link-svg"
+                            src="img/svg/hero-link.svg"
+                            alt="===svg==="
+                        />
+                        Bekijk de film
+                    </a>
+                </div>
+            </section>
+            <section class="features">
+                <div class="container features__container">
+                    <div class="features__box">
+                        <h2 class="features__title">Duurzame materialen</h2>
+                        <p class="features__label">
+                            Alle EcoCabins hebben een hoge isolatiewaarde,
+                            worden geproduceerd met indien mogelijk duurzame
+                            en/of natuurlijke materialen en hebben als
+                            opvallende uiterlijke kenmerk de ‘ronde hoeken’,
+                            mogelijk gemaakt door het specifieke
+                            materiaalgebruik. De voordelen van bouwen met hout
+                            zijn legio: hout is licht, flexibel, isoleert goed
+                            en bouwt snel en efficiënt.
+                        </p>
+                        <a href="#" class="features__button">Lees meer</a>
+                    </div>
+                    <img
+                        class="features__img"
+                        src="img/features.jpg"
+                        alt="===jpg==="
+                    />
+                </div>
+            </section>
+            <section class="innovation">
+                <div class="container innovation__container">
+                    <h2 class="innovation__title">Innovatie</h2>
+                    <div class="innovation__box">
+                        <p class="innovation__label">
+                            Wij hebben als doel om de EcoCabins voortdurend
+                            verder te ontwikkelen en innoveren, zodat de
+                            EcoCabins uiteindelijk 100% duurzaam en circulair
+                            zijn. Voorwaarde hierbij is dat de EcoCabins
+                            betaalbaar blijven. Met behulp van de zon, de wind
+                            en de beste isolatie geniet u van.
+                        </p>
+                        <p class="innovation__label">
+                            Alle EcoCabins hebben een hoge isolatiewaarde,
+                            worden geproduceerd met indien mogelijk duurzame
+                            en/of natuurlijke materialen en hebben als
+                            opvallende uiterlijke kenmerk de ‘ronde hoeken’,
+                            mogelijk gemaakt door het specifieke
+                            materiaalgebruik De voordelen van bouwen.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
     </body>
 </html>

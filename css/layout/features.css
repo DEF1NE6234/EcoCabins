@@ -1,0 +1,60 @@
+.features {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--background-color-primary);
+    padding: var(--space-l) 0;
+}
+.features__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: left;
+    gap: var(--space-m);
+}
+.features__box {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    text-align: left;
+    gap: var(--space-m);
+}
+.features__title {
+    font-family: "Merriweather", sans-serif;
+    color: var(--text-color-thirdy);
+    font-weight: 900;
+    font-size: clamp(1.5rem, 6.2vw, 1.875rem);
+}
+.features__label {
+    font-family: "Rubik", sans-serif;
+    color: var(--text-color-secondary);
+    font-weight: 400;
+    font-size: 0.875rem;
+}
+.features__button {
+    font-family: "Rubik", sans-serif;
+    color: var(--text-color-thirdy);
+    font-weight: 500;
+    font-size: 0.75rem;
+    padding: var(--space-s) var(--space-l);
+    border-radius: var(--border-radius-s);
+    border: solid 2px var(--text-color-secondary);
+}
+.features__img {
+    display: none;
+}
+
+@media screen and (min-width: 744px) {
+    .features__container {
+        flex-direction: row;
+    }
+    .features__img {
+        display: block;
+        width: 32.2vw;
+    }
+    .features__box {
+        width: calc(100% - 33vw - var(--space-l));
+    }
+}
