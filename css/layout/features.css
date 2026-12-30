@@ -13,6 +13,7 @@
     justify-content: space-between;
     text-align: left;
     gap: var(--space-m);
+    position: relative;
 }
 
 .features__box {
@@ -36,6 +37,8 @@
     color: var(--text-color-secondary);
     font-weight: 400;
     font-size: 0.875rem;
+    line-height: calc(var(--space-m) * 1.25);
+    width: 50%;
 }
 
 .features__button {
@@ -69,7 +72,7 @@
     display: none;
 }
 
-@media screen and (min-width: 744px) {
+@media screen and (min-width: 744px) and (max-width: 1279px) {
     .features__container {
         flex-direction: row;
     }
@@ -81,5 +84,14 @@
 
     .features__box {
         width: calc(100% - 33vw - var(--space-l));
+    }
+}
+@media screen and (min-width: 1280px) {
+    .features__img {
+        display: block;
+        position: absolute;
+        right: 10%;
+        top: -100%;
+        width: 25vw;
     }
 }
